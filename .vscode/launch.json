@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Flutter: Chrome",
+      "type": "dart",
+      "request": "launch",
+      "deviceId": "chrome",
+      "flutterMode": "debug",
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "Flutter: Windows",
+      "type": "dart",
+      "request": "launch",
+      "deviceId": "windows",
+      "flutterMode": "debug",
+      "program": "lib/main.dart"
+    }
+  ]
+}
